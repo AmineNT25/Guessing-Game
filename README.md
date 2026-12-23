@@ -1,1 +1,7 @@
-Guessing Game
+"# Guessing Game" 
+"" 
+"## Project Information" 
+"" 
+"Date and time: $(date)" 
+"" 
+"Lines of code in guessinggame.sh: $(wc -l < guessinggame.sh)" 
