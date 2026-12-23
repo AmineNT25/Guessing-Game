@@ -1,5 +1,9 @@
 
-README.md:
+.PHONY: all FORCE
+
+all: README.md
+
+README.md: FORCE
 	echo "# Guessing Game" > README.md
 	echo "" >> README.md
 	echo "## Project Information" >> README.md
@@ -8,6 +12,4 @@ README.md:
 	echo "" >> README.md
 	echo "Lines of code in guessinggame.sh: $$(wc -l < guessinggame.sh)" >> README.md
 
-.PHONY: all
-
-all: README.md
+FORCE:
